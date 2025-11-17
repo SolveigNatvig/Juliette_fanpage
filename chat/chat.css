@@ -1,0 +1,67 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family:'arial', sans-serif;
+  }
+
+  body{
+    background-color: rgb(249, 224, 174);
+  }
+
+  .container{
+    width:100vw;
+    height:91vh;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+  }
+
+  form{
+    background: rgba(104, 44, 14, 0.5);;
+    display: flex;
+    flex-direction: column;
+    padding: 2vw 4vw;
+    width: 90%;
+    max-width: 500px;
+    border-radius: 10px;
+  }
+
+  form h3{
+    color: rgba(104, 44, 14);
+    font-weight: 800;
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+
+  form input, form textarea, #oldMessages{
+    border:0;
+    margin: 10px 0;
+    padding: 20px;
+    outline: none;
+    background: rgb(249, 224, 174);;
+    font-size: 16px;
+  }
+
+  form button{
+    padding: 15px;
+    color: rgb(249, 224, 174);;
+    background-color:rgba(104, 44, 14);
+    font-size: 18px;
+    border: 0;
+    outline: none;
+    cursor: pointer;
+  }
+
+#old{
+  list-style: none;
+  display: inline-block;
+}
+
+@media all and (max-width: 1050px){
+  #oldMessages{
+    width: 80%;
+    align-items: center;
+  }
+}

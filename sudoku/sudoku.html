@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sudoku</title>
+    <link rel="stylesheet" href="sudoku_style.css">
+    <script src="sudoku.js"></script>
+</head>
+
+<nav>
+	<div class="logo">
+		<p id="logo2">SoublinGames</p>
+	</div>
+
+	<label for="btn" class="icon">
+    <span>MENU</span>
+  </label>
+  <input type="checkbox" id="btn">
+  <ul>
+    <li><a href="../index.html">HOME</a></li>
+      
+    <li>
+      <label for="btn-1" class="show">PLAY+</label>
+      <a href="#" id="engasjerdeg_pc">GAMES</a>
+      <input type="checkbox" id="btn-1">
+      <ul>
+        <li><a href="../hangman/hangman.html">HangLiv</a</li>
+        <li><a href="../quiz/quiz.html">Quiz</a></li>
+        <li><a href="sudoku.html">Sudoku</a></li>
+      </ul>
+    </li>
+
+
+
+   <li>
+        <a href="../gallery/Gallery.html">GALLERY</a>
+      </li>
+
+      <li>
+        <a href="../chat/chat.html">GET IN TOUCH</a>
+      </li>
+
+      <li>
+        <a href="../login/LOGIN.html">LOGIN</a>
+      </li>
+    
+  </ul>
+</nav>
+
+<header>
+  <h1>Sudoku</h1>
+  <div id="setup-game">
+    <div id="diff">
+      <h3>Velg vanskelighetsgrad: </h3>
+      <label><input id="diff-1" type="radio" name="diff" value="easy" checked>Lett</label>
+      <label><input id="diff-2" type="radio" name="diff" value="medium">Middels</label>
+      <label><input id="diff-3" type="radio" name="diff" value="hard">Vanskelig</label>
+    </div>
+    <div id="time">
+      <h3>Velg tid: </h3>
+      <label><input id="time-1" type="radio" name="time" value="three" checked>10 Min</label>
+      <label><input id="time-2" type="radio" name="time" value="five">20 Min</label>
+      <label><input id="time-3" type="radio" name="time" value="ten">30 Min</label>
+    </div>
+    <div id="theme">
+      <h3>Velg tema: </h3>
+      <label><input id="theme-1" type="radio" name="theme" value="light" checked>Lys</label>
+      <label><input id="theme-2" type="radio" name="theme" value="dark">Mørk</label>
+      <label><input id="theme-3" type="radio" name="theme" value="juliette">Juliette</label>
+    </div>
+  </div>
+  <button id="start-btn">Lag nytt spill!</button>
+</header>
+
+<body>
+    <div id="stats">
+        <p id="timer"></p>
+        <p id="lives"></p>
+    </div>
+    <div id="game">
+        <div id="board"></div>
+        <div id="number-container" class="hidden">
+            <p id="one">1</p>
+            <p id="two">2</p>
+            <p id="three">3</p>
+            <p id="four">4</p>
+            <p id="five">5</p>
+            <p id="six">6</p>
+            <p id="seven">7</p>
+            <p id="eight">8</p>
+            <p id="nine">9</p>
+        </div>
+    </div>
+</body>
+
+  <footer>
+    <p>Laget av Juliettes venner</p>
+  </footer>
+
+</html>

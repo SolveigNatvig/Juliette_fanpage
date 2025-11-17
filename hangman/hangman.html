@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="../aindex/navbar_style.css" rel="stylesheet" />
+  <title>HangLiv</title>
+  
+  <script               
+  src="https://www.gstatic.com/firebasejs/8.6.2/firebase-app.js">
+  </script>
+  
+  <script src="https://www.gstatic.com/firebasejs/8.6.2/firebase-firestore.js"></script>
+  
+  <style>
+    body{
+      background: url("https://media.giphy.com/media/frHJngrzOR3LCzdUDF/giphy.gif");
+      background-repeat: no-repeat;
+      background-size:cover; 
+      /*height: 100vh;*/
+      color: #fff;
+    }
+    
+    #overskrift{
+      font-size: 40px;
+    }
+    
+    /*#oppeVen{
+      display:  flex;
+      flex-directon: row;
+    }*/
+
+    #liste {
+      margin-left: 3%;
+    }
+
+    #liste ol {
+      margin-top: 4px;
+      margin-left: 2%;
+    }
+    
+    .midtdel{
+      text-align: center;
+    }
+    #midtNede{
+      font-size: 40px;
+    }
+    .gjett{
+      margin-left: 2%;
+      margin-top: 10px;
+      font-size: 20px;
+    }
+    .fotnote{
+      font-size: 15px;
+    }
+    .knapp{
+      background-color: #FFAE42;
+      padding: 10px;
+      font-size: 15px;
+      cursor: pointer;
+      /*margin-bottom: 5%;*/
+    }
+    .knappT{
+      font-size: 15px;
+      padding: 5px;
+      margin: 10px;
+      font-size: 25px;
+      cursor: pointer;
+    }
+    nav{
+      margin-bottom: 1%;
+    }
+    
+    @media(max-width: 977px){
+      #midtNede{
+        font-size: 20px;
+      }
+      .knappT{
+        font-size: 15px;
+      }
+    }
+     @media(max-width: 470px){
+        body{
+          height: 110vh;
+        }
+     }
+  </style>
+</head>
+  
+<body>
+  <nav>
+		<div class="logo">
+			<p id="logo2">SoublinGames</p>
+		</div>
+
+		<label for="btn" class="icon">
+      <span>MENU</span>
+    </label>
+    <input type="checkbox" id="btn">
+    <ul>
+      <li><a href="../index.html">HOME</a></li>
+      
+      <li>
+        <label for="btn-1" class="show">PLAY+</label>
+        <a href="#" id="engasjerdeg_pc">GAMES</a>
+        <input type="checkbox" id="btn-1">
+        <ul>
+          <li><a href="hangman.html">HangLiv</a></li>
+          <li><a href="../quiz/quiz.html">Quiz</a></li>
+          <li><a href="../sudoku/sudoku.html">Sudoku</a></li>
+        </ul>
+      </li>
+
+      <li>
+        <a href="../gallery/Gallery.html">GALLERY</a>
+      </li>
+
+      <li>
+        <a href="../chat/chat.html">GET IN TOUCH</a>
+      </li>
+
+      <li>
+        <a href="../login/LOGIN.html">LOGIN</a>
+      </li>
+    </ul>
+      </nav>
+  
+  <div class="hele">
+      <h1 class="midtdel" id="overskrift">HangLiv</h1>
+      <div class="gjett"> Wrong guesses: <span id="feil">0 </span> out of <span class="max"> 6</span></div>
+
+        <div class="gjett">
+        <h3>Latest Top Scores:</h3>
+        <ol id="liste">
+        </ol>
+        </div>
+    
+    
+    <div class="midtdel" id="midtNede"> 
+      <img id="bilde" src="hangman0.png" alt="hangmanbilde">
+      <p>Guess a word that has something to do with Juliette:</p>
+      <p class="fotnote"><i>(The words are in English, Norwegian or French;)</i></p> 
+      <p id="ordgjett">The word:</p>
+      <div id="tastatur"></div>
+      <button id="resetbtn" class="knapp">Reset</button>
+    </div>
+  </div>
+
+  	<!-- The core Firebase JS SDK is always required and must be listed first -->
+<!-- <script src="https://www.gstatic.com/firebasejs/8.6.2/firebase-app.js"></script> -->
+ 
+<!-- TODO: Add SDKs for Firebase products that you want to use
+     https://firebase.google.com/docs/web/setup#available-libraries -->
+<script src="https://www.gstatic.com/firebasejs/8.6.2/firebase-firestore.js"></script>
+  <script src="hangman.js"></script>
+</body>
+  
+</html>
+
+<!--
+Kilde:
+https://www.youtube.com/watch?v=dgvyE1sJS3Y 
+-->

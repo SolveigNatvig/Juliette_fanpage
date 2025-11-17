@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <link href="../aindex/navbar_style.css" rel="stylesheet"/>
+    <link href="quiz_style.css" rel="stylesheet"/>
+  </head>
+  <body>
+
+    <nav>
+		<div class="logo">
+			<p id="logo2">SoublinGames</p>
+		</div>
+
+		<label for="btn" class="icon">
+      <span>MENU</span>
+    </label>
+    <input type="checkbox" id="btn">
+    <ul>
+      <li><a href="../index.html">HOME</a></li>
+      
+      <li>
+        <label for="btn-1" class="show">PLAY+</label>
+        <a href="#" id="engasjerdeg_pc">GAMES</a>
+        <input type="checkbox" id="btn-1">
+        <ul>
+          <li><a href="../hangman/hangman.html">HangLiv</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="../sudoku/sudoku.html">Sudoku</a></li>
+        </ul>
+      </li>
+
+
+      <li>
+        <a href="../gallery/Gallery.html">GALLERY</a>
+      </li>
+
+      <li>
+        <a href="../chat/chat.html">GET IN TOUCH</a>
+      </li>
+
+      <li>
+        <a href="../login/LOGIN.html">LOGIN</a>
+      </li>
+    </ul>
+    </nav>
+    
+    <div id="main">
+      
+    <h1>How well do you know Juliette?</h1>
+    <h2>Let's find out!</h2>
+
+    <div id="quiz" class="box">
+      
+      <label for="answer" id="question"></label>
+      <input type="text" id="answer">
+
+      <button id="quizBtn">Next question</button>
+      
+
+      <p id="totPoints"></p>
+      
+    </div>
+    </div>
+
+    <script src="quiz.js"></script>
+  </body>
+</html>

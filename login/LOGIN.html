@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+  <head>
+  <meta charset="utf-8">
+  <title>Login</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+
+  <link href="../aindex/navbar_style.css" rel="stylesheet" />
+  <link href="LOGIN_style.css" rel="stylesheet" />
+
+   </head>
+   <body>
+  <nav>
+		<div class="logo">
+			<p id="logo2">SoublinGames</p>
+		</div>
+
+		<label for="btn" class="icon">
+      <span>MENU</span>
+    </label>
+    <input type="checkbox" id="btn">
+    <ul>
+      <li><a href="../index.html">HOME</a></li>
+      
+      <li>
+        <label for="btn-1" class="show">PLAY+</label>
+        <a href="#" id="engasjerdeg_pc">GAMES</a>
+        <input type="checkbox" id="btn-1">
+        <ul>
+          <li><a href="../hangman/hangman.html">HangLiv</a></li>
+          <li><a href="../quiz/quiz.html">Quiz</a></li>
+          <li><a href="../sudoku/sudoku.html">Sudoku</a></li>
+        </ul>
+      </li>
+
+
+      <li>
+        <a href="../gallery/Gallery.html">GALLERY</a>
+      </li>
+
+      <li>
+        <a href="../chat/chat.html">GET IN TOUCH</a>
+      </li>
+
+      <li>
+        <a href="LOGIN.html">LOGIN</a>
+      </li>
+    </ul>
+      </nav>
+
+
+
+
+
+
+
+  <div class="container">   
+      <div class="area">
+         <div class="title-text">
+            <div class="title login" style="margin-left: 0%; margin-right:20%;">
+               <h3>LOGIN</h3>
+            </div>
+            <div class="title signup">
+               <h3>SIGNUP</h3>
+            </div>
+         </div>
+         <div class="form-container">
+            <div class="slide-controls">
+               <input type="radio" name="slide" id="login" class="inputlogin2" checked>
+              
+               <input type="radio" name="slide" id="signup">
+              
+               <label for="login" class="slide login">Login</label>
+              
+               <label for="signup" class="slide signup">Signup</label>
+              
+            </div>
+           
+            <div class="form-inner">
+               <form action="#" class="login">
+                  <div class="field">
+                     <input type="text" placeholder="Email Address" id="loginEmail" required>
+                  </div>
+                  <div class="field">
+                     <input type="password" placeholder="Password" id="loginPassword" required>
+                  </div>
+                  <div class="pass-link">
+                     <a href="#">Forgot password?</a>
+                  </div>
+                  <div class="field btn">
+                      <button type="submit" value="Login" id="loginID">Login</button>
+                     <!--<div class="btn-layer"></div>
+                     <input type="submit" value="Login">-->
+                  </div>
+                  <div class="signup-link">
+                     Not a member? <a href="">Signup now</a>
+                  </div>
+               </form>
+               <form action="#" class="signup">
+                  <div class="field">
+                     <input type="text" id="emailId" placeholder="Email Address" required>
+                  </div>
+                  <div class="field">
+                     <input type="password" id="passwordId"placeholder="Password" required>
+                  </div>
+                  <div class="field">
+                     <input type="password" id="confpassId" placeholder="Confirm password" required>
+                  </div>
+                 <div class="age">
+                     <input type="date" id="birthdate">
+                </div>
+                  <div class="field btn">
+                     <!--<div class="btn-layer"></div>
+                     <input type="submit" value="Signup">-->
+                     <button type="submit" value="Signup" class="signup" id="signupID">Signup</button>
+                  </div>
+               </form>
+            </div>
+         </div>
+      </div>
+  </div>
+
+        <script src="https://www.gstatic.com/firebasejs/8.6.8/firebase-app.js"></script>
+        <script src="https://www.gstatic.com/firebasejs/8.6.8/firebase-auth.js"></script>
+        <script src="https://www.gstatic.com/firebasejs/8.6.8/firebase-database.js"></script>
+      <!-- <script href="login.js" rel="stylesheet"></script> -->
+      
+     
+      <script>
+       //deklarerer variabler
+         let loginText = document.querySelector(".title-text .login");
+         let loginForm = document.querySelector("form.login");
+         let signupText = document.querySelector(".title-text .singup");
+         let signupForm = document.querySelector("form.signup");
+         let loginBtn = document.querySelector("label.login");
+         let signupBtn = document.querySelector("label.signup");
+         let signupLink = document.querySelector("form .signup-link a");
+
+  signupBtn.onclick = (()=>{
+           loginForm.style.marginLeft = "-50%";
+           loginText.style.marginLeft = "-70%";
+         });
+         loginBtn.onclick = (()=>{
+           loginForm.style.marginLeft = "0%";
+           loginText.style.marginLeft = "0%";
+           loginText.style.marginRight = "20%";
+         });
+         signupLink.onclick = (()=>{
+           signupBtn.click();
+           return false;
+         });               
+  
+      </script>
+
+    <script src="login.js"></script>
+
+     
+   </body>
+</html>
+
+
+<!--KILDER:
+
+https://www.youtube.com/watch?v=V8PU_geaCCU            
+-->
